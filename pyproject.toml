@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dropsort"
+version = "1.0.0"
+description = "Automatically organize your Windows Downloads folder by year, month, and file category."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Mehul Vishwakarma" }]
+keywords = [
+    "downloads",
+    "file-organizer",
+    "automation",
+    "windows",
+    "watchdog",
+    "productivity",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Win32 (MS Windows)",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Desktop Environment :: File Managers",
+    "Topic :: Utilities",
+]
+dependencies = [
+    "watchdog>=3.0",
+    "plyer>=2.1",
+]
+
+[project.urls]
+Homepage = "https://github.com/Mehul-Vishwakarma/dropsort"
+Repository = "https://github.com/Mehul-Vishwakarma/dropsort"
+Issues = "https://github.com/Mehul-Vishwakarma/dropsort/issues"
+
+[project.scripts]
+dropsort = "organizer:main"
+
+[tool.setuptools]
+py-modules = ["organizer"]
